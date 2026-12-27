@@ -1,19 +1,22 @@
 {
- "kod": 9,
- "nazev": "1.6.2",
- "soubor": "Hladina-1.6.2.apk",
- "sha256": "f02a82a775cac0bb88c5da4b1ce173bbbbbaf229227fad6c69d1640c7171d449",
- "hladina": 41,
+ "kod": 10,
+ "nazev": "1.6.3",
+ "soubor": "Hladina-1.6.3.apk",
+ "sha256": "da931b42433b02a16fac544e7c2eeb1e6898e609b793675a99e6f0adb9242a3f",
+ "hladina": 42,
  "co": [
-  "Když smažeš oblast, ukážu ti, co všechno v ní je, a ty vybereš, kam to půjde. Úkoly a návyky můžou být i bez oblasti."
+  "Na ploše telefonu ukazuju v Dnešku už jen dnešní úkoly, nejdůležitější nahoře.",
+  "Když u nového úkolu nebo návyku nevybereš oblast, před uložením se zeptám, kam patří.",
+  "Úkol už k návyku nepřipojuju sama. Jen ti to navrhnu a ty rozhodneš."
  ],
  "pc": {
   "zaklad": 1,
-  "sha256": "337314b98c7b1903cf94c02b9d21a3af449909bdec8ae6917c2aaff678dee6cd",
-  "podpis": "LCnQtTkBbIzqfSIhdVBwenBWDJHjyrtzMiGj6xyMJb19dQJrO6TjSPfWNCZJeVj5lkQIPX0OUAdzwur6lHXDCg==",
-  "soubor": "Hladina-pc-1.6.2.hl",
+  "sha256": "71118105fd44e6598d8d9195da4e2febab5a531df8435ec268fa77be6c4c31ec",
+  "podpis": "BmMjbGslHYXEF0iiIomfbqyC6mp+BeUwEf5pfPILks4pCW2J3+ZpXpAY3SDlHIVn0NA1ngiCSvchimq5osvvDQ==",
+  "soubor": "Hladina-pc-1.6.3.hl",
   "co": [
-   "Když smažeš oblast, ukážu ti, co všechno v ní je, a ty vybereš, kam to půjde. Úkoly a návyky můžou být i bez oblasti."
+   "Když u nového úkolu nebo návyku nevybereš oblast, před uložením se zeptám, kam patří.",
+   "Úkol už k návyku nepřipojuju sama. Jen ti to navrhnu a ty rozhodneš."
   ]
  }
 }
