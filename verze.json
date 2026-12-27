@@ -1,11 +1,23 @@
 {
- "kod": 5,
- "nazev": "1.4",
- "soubor": "Hladina-1.4.apk",
- "sha256": "2e0a96d4f404fc29fca4f14550e1e4ca3e7a879a43b631c096a0e04795a12777",
- "hladina": 36,
+ "kod": 6,
+ "nazev": "1.5",
+ "soubor": "Hladina-1.5.apk",
+ "sha256": "77162197d5df0a2f34a378045c383a417ea59afe4069b8727d25991ef4fe77d3",
+ "hladina": 37,
  "co": [
-  "Když vyjde nová verze, ukážu ti nejdřív, co se v ní změnilo.",
-  "Po každé aktualizaci ti sem vypíšu, co přibylo v telefonu."
- ]
+  "Umím být v počítači i v mobilu zároveň. Přihlas se na obou stejným Google účtem a uvidíš všude totéž.",
+  "Když mi povolíš Google Kalendář, zapíšu do něj úkoly z počítače i z mobilu.",
+  "V deníku je teď víc klidu, fotky se do něj už nepřidávají. Ty, které tam máš, zůstaly."
+ ],
+ "pc": {
+  "zaklad": 1,
+  "sha256": "03608395fe7c00566bdddde21658436c5243e2e9de475dc9b3488724e140b868",
+  "podpis": "0HIpa6GBPaYkoG/ibpJYp3v2COrggFakCgosAE/oicVFzFu6YgM5PXWnMikLeQR8GAI7Hq4uFLmOjaeYb7ESCA==",
+  "soubor": "Hladina-pc-1.5.hl",
+  "co": [
+   "Umím být v počítači i v mobilu zároveň. Přihlas se na obou stejným Google účtem a uvidíš všude totéž.",
+   "Když mi povolíš Google Kalendář, zapíšu do něj úkoly z počítače i z mobilu.",
+   "V deníku je teď víc klidu, fotky se do něj už nepřidávají. Ty, které tam máš, zůstaly."
+  ]
+ }
 }
