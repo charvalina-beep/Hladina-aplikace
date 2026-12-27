@@ -1,25 +1,19 @@
 {
- "kod": 8,
- "nazev": "1.6.1",
- "soubor": "Hladina-1.6.1.apk",
- "sha256": "76f229e712aee35fe792442989578fba2ee17968b828f0be9e40ba0128b78a69",
- "hladina": 40,
+ "kod": 9,
+ "nazev": "1.6.2",
+ "soubor": "Hladina-1.6.2.apk",
+ "sha256": "f02a82a775cac0bb88c5da4b1ce173bbbbbaf229227fad6c69d1640c7171d449",
+ "hladina": 41,
  "co": [
-  "Na ploše telefonu mám zase čisté odlesky v očích.",
-  "Podbarvení důležitých úkolů na ploše je teď hladké, bez pruhů.",
-  "Ve světlých barvách je pode mnou v rohu konečně pořádně vidět hladina.",
-  "Barvu oblastí, cílů a důležitosti si teď vybereš z hezčí palety a doladíš posuvníky.",
-  "Ve višňové barvě mám novou čelenku. Je tmavě višňová, růžová na mně skoro nebyla vidět."
+  "Když smažeš oblast, ukážu ti, co všechno v ní je, a ty vybereš, kam to půjde. Úkoly a návyky můžou být i bez oblasti."
  ],
  "pc": {
   "zaklad": 1,
-  "sha256": "14dc685e2ca490a7b102c1a2d87f23d9afdf6573704aca3c7599705fbcc74191",
-  "podpis": "4jj65jnHTygoJ6kuGvLj3Ey6DBevSXTu6tJJPxY8Jmcs0OhJKlozKJuruwxS9Bx28rOowcdTyxM8ZLWcIscCBA==",
-  "soubor": "Hladina-pc-1.6.1.hl",
+  "sha256": "337314b98c7b1903cf94c02b9d21a3af449909bdec8ae6917c2aaff678dee6cd",
+  "podpis": "LCnQtTkBbIzqfSIhdVBwenBWDJHjyrtzMiGj6xyMJb19dQJrO6TjSPfWNCZJeVj5lkQIPX0OUAdzwur6lHXDCg==",
+  "soubor": "Hladina-pc-1.6.2.hl",
   "co": [
-   "Ve světlých barvách je pode mnou v rohu konečně pořádně vidět hladina.",
-   "Barvu oblastí, cílů a důležitosti si teď vybereš z hezčí palety a doladíš posuvníky.",
-   "Ve višňové barvě mám novou čelenku. Je tmavě višňová, růžová na mně skoro nebyla vidět."
+   "Když smažeš oblast, ukážu ti, co všechno v ní je, a ty vybereš, kam to půjde. Úkoly a návyky můžou být i bez oblasti."
   ]
  }
 }
