@@ -1,23 +1,23 @@
 {
- "kod": 6,
- "nazev": "1.5",
- "soubor": "Hladina-1.5.apk",
- "sha256": "77162197d5df0a2f34a378045c383a417ea59afe4069b8727d25991ef4fe77d3",
- "hladina": 37,
+ "kod": 7,
+ "nazev": "1.6",
+ "soubor": "Hladina-1.6.apk",
+ "sha256": "cca2265d0f6869c46671c34851fa56ef09611926dd7f75722316dd83fba89ae9",
+ "hladina": 38,
  "co": [
-  "Umím být v počítači i v mobilu zároveň. Přihlas se na obou stejným Google účtem a uvidíš všude totéž.",
-  "Když mi povolíš Google Kalendář, zapíšu do něj úkoly z počítače i z mobilu.",
-  "V deníku je teď víc klidu, fotky se do něj už nepřidávají. Ty, které tam máš, zůstaly."
+  "Umím být i na ploše telefonu! Podrž na ní prst, vyber Widgety a najdi Hladinu. Čeká tam na tebe dnešek, návyky, rychlý zápis i já.",
+  "Úkoly a návyky odškrtneš rovnou na ploše. Když se překlepneš, pár vteřin tam bude tlačítko Vrátit úkol.",
+  "Mám deset nových barev! Třeba levandulovou, švestkovou nebo skořicovou. Vyber si v Nastavení.",
+  "Dřívější barvy se samy změnily na nejbližší nové: růžová na švestkovou, modrá na borůvkovou a zelená na eukalyptovou."
  ],
  "pc": {
   "zaklad": 1,
-  "sha256": "03608395fe7c00566bdddde21658436c5243e2e9de475dc9b3488724e140b868",
-  "podpis": "0HIpa6GBPaYkoG/ibpJYp3v2COrggFakCgosAE/oicVFzFu6YgM5PXWnMikLeQR8GAI7Hq4uFLmOjaeYb7ESCA==",
-  "soubor": "Hladina-pc-1.5.hl",
+  "sha256": "9ff8d9422788490d54a5e3a1ba48f9af910dde8c002d599fe4523bdb836a528a",
+  "podpis": "hmK4nF+F/Zizoolc+Qzt2T+TUujsBv+AgZY9Lo3OR/4Lu//lS6fJ6mBbe7xXu/0Kjut3I16wOVd0hj5UhlFlAw==",
+  "soubor": "Hladina-pc-1.6.hl",
   "co": [
-   "Umím být v počítači i v mobilu zároveň. Přihlas se na obou stejným Google účtem a uvidíš všude totéž.",
-   "Když mi povolíš Google Kalendář, zapíšu do něj úkoly z počítače i z mobilu.",
-   "V deníku je teď víc klidu, fotky se do něj už nepřidávají. Ty, které tam máš, zůstaly."
+   "Mám deset nových barev! Třeba levandulovou, švestkovou nebo skořicovou. Vyber si v Nastavení.",
+   "Dřívější barvy se samy změnily na nejbližší nové: růžová na švestkovou, modrá na borůvkovou a zelená na eukalyptovou."
   ]
  }
 }
