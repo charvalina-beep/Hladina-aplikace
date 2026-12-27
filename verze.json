@@ -1,19 +1,19 @@
 {
- "kod": 11,
- "nazev": "1.6.4",
- "soubor": "Hladina-1.6.4.apk",
- "sha256": "cae75ddd097d109c7b21f19c61d1320e4944d751a70989c2f0177465bc4162f8",
- "hladina": 42,
+ "kod": 12,
+ "nazev": "1.6.5",
+ "soubor": "Hladina-1.6.5.apk",
+ "sha256": "7b143a84a33733ffaf8a706515fd16ebcb806f573b6bba2cf76434a71c1d3ad9",
+ "hladina": 43,
  "co": [
-  "Na ploše telefonu sedím níž ve vodě, spodek mám pěkně ponořený."
+  "Oblasti si můžeš seřadit podle sebe. V Nastavení je chyť za čárky vlevo a přesuň."
  ],
  "pc": {
   "zaklad": 1,
-  "sha256": "7275d2fe4c9ce86639bdcb6673d5cd485fa3471a5f1bed355d92e240677773c1",
-  "podpis": "9/dYiDITrmx94F7uyMWJccoV5EKHjwuAyRo7QuNUGuZ94VmUsKbjeXloKAfxPbdHHWjLnRtEWgTWOjpGlmcKCQ==",
-  "soubor": "Hladina-pc-1.6.4.hl",
+  "sha256": "9a15492dc628cbcd9cc4c37ea0b17c7f7178a7e19bb2fa16a5eb9f5ce3ecdbf4",
+  "podpis": "P5vWzzGdfzyOnx8fmh6fYfOXhkt3MxztmGI4E6DMwPSxqPzWSTKSqqVerY64yG17iFE4nSze/GhFpzhT8brFBA==",
+  "soubor": "Hladina-pc-1.6.5.hl",
   "co": [
-   "V počítači je všechno při starém, jen mám stejné číslo verze jako v telefonu."
+   "Oblasti si můžeš seřadit podle sebe. V Nastavení je chyť za čárky vlevo a přesuň."
   ]
  }
 }
