@@ -1,21 +1,29 @@
 {
- "kod": 13,
- "nazev": "1.6.6",
- "soubor": "Hladina-1.6.6.apk",
- "sha256": "58b1eccb456da3c62bad99fae8b9a5e6d9c691ea2e1316248f80d90d959e38dd",
- "hladina": 44,
+ "kod": 14,
+ "nazev": "1.7",
+ "soubor": "Hladina-1.7.apk",
+ "sha256": "85cdda9f6c9fb9bc6a316f18e9258b2d7c760c62f23efc8bf023f0c5ab6d18f4",
+ "hladina": 45,
  "co": [
-  "Části Nastavení sbalíš a rozbalíš klepnutím na nadpis.",
-  "Tlačítko Uložit mají teď i narozeniny, kalendář, Notion a pořadí menu."
+  "Připomenutí ti teď v telefonu nosím osobně. Úkol nebo návyk v upozornění rovnou odškrtneš, nebo se ti ozvu za hodinu znovu.",
+  "Úkoly, návyky a nákupní seznamy ti umím připomenout. Vybereš si kdy a jestli se mám ozvat já, Google Kalendář, nebo oba.",
+  "Nákupnímu seznamu nastavíš, do kdy ho potřebuješ koupit.",
+  "Co se blíží, ukazuju na Dnešku v přehledných štítcích.",
+  "Levandulová barva je o kousek fialovější a logo se obléká do barvy, kterou máš zrovna vybranou.",
+  "Rozbalovací seznamy už vypadají jako zbytek Hladiny."
  ],
  "pc": {
   "zaklad": 1,
-  "sha256": "1fdfade5ce38f2216b460733d6dc62a29ed02a896ed6a011d37b7b80be436d9f",
-  "podpis": "//GAmsjXI6yZkrrk00igyzl0eq91ztAcvhECIQ7pzndnPPAb9qbcEp1gQ+8Mj0l99s8RrEGnOCfn0Rz2Tnq0Bw==",
-  "soubor": "Hladina-pc-1.6.6.hl",
+  "sha256": "90ff425a1c4ba15fa139dd1e49f15d8cc8eaac439ee4cbf2bf3f11767d9d83b4",
+  "podpis": "91DGWza8Yt6vsjsK7rovftpfJuRSDwmG77xnkwDP1EgILDHLNIeEwF2mT1qcqZNPWWPd2Rw3jc3mGV64hT5IBQ==",
+  "soubor": "Hladina-pc-1.7.hl",
   "co": [
-   "Části Nastavení sbalíš a rozbalíš klepnutím na nadpis.",
-   "Tlačítko Uložit mají teď i narozeniny, kalendář, Notion a pořadí menu."
+   "V počítači připomínám, jen když máš Hladinu otevřenou. Ikonu mám teď samotné logo, aby byla vidět i zmenšená.",
+   "Úkoly, návyky a nákupní seznamy ti umím připomenout. Vybereš si kdy a jestli se mám ozvat já, Google Kalendář, nebo oba.",
+   "Nákupnímu seznamu nastavíš, do kdy ho potřebuješ koupit.",
+   "Co se blíží, ukazuju na Dnešku v přehledných štítcích.",
+   "Levandulová barva je o kousek fialovější a logo se obléká do barvy, kterou máš zrovna vybranou.",
+   "Rozbalovací seznamy už vypadají jako zbytek Hladiny."
   ]
  }
 }
