@@ -1,1 +1,11 @@
-{"kod": 4, "nazev": "1.3", "soubor": "Hladina-1.3.apk", "sha256": "f618c016e5551f98e62f9dc698fb3e7f02d21c9622630fb9639cb13d93bcde95"}
+{
+ "kod": 5,
+ "nazev": "1.4",
+ "soubor": "Hladina-1.4.apk",
+ "sha256": "2e0a96d4f404fc29fca4f14550e1e4ca3e7a879a43b631c096a0e04795a12777",
+ "hladina": 36,
+ "co": [
+  "Když vyjde nová verze, ukážu ti nejdřív, co se v ní změnilo.",
+  "Po každé aktualizaci ti sem vypíšu, co přibylo v telefonu."
+ ]
+}
