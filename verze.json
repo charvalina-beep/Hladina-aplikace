@@ -1,19 +1,21 @@
 {
- "kod": 12,
- "nazev": "1.6.5",
- "soubor": "Hladina-1.6.5.apk",
- "sha256": "7b143a84a33733ffaf8a706515fd16ebcb806f573b6bba2cf76434a71c1d3ad9",
- "hladina": 43,
+ "kod": 13,
+ "nazev": "1.6.6",
+ "soubor": "Hladina-1.6.6.apk",
+ "sha256": "58b1eccb456da3c62bad99fae8b9a5e6d9c691ea2e1316248f80d90d959e38dd",
+ "hladina": 44,
  "co": [
-  "Oblasti si můžeš seřadit podle sebe. V Nastavení je chyť za čárky vlevo a přesuň."
+  "Části Nastavení sbalíš a rozbalíš klepnutím na nadpis.",
+  "Tlačítko Uložit mají teď i narozeniny, kalendář, Notion a pořadí menu."
  ],
  "pc": {
   "zaklad": 1,
-  "sha256": "9a15492dc628cbcd9cc4c37ea0b17c7f7178a7e19bb2fa16a5eb9f5ce3ecdbf4",
-  "podpis": "P5vWzzGdfzyOnx8fmh6fYfOXhkt3MxztmGI4E6DMwPSxqPzWSTKSqqVerY64yG17iFE4nSze/GhFpzhT8brFBA==",
-  "soubor": "Hladina-pc-1.6.5.hl",
+  "sha256": "1fdfade5ce38f2216b460733d6dc62a29ed02a896ed6a011d37b7b80be436d9f",
+  "podpis": "//GAmsjXI6yZkrrk00igyzl0eq91ztAcvhECIQ7pzndnPPAb9qbcEp1gQ+8Mj0l99s8RrEGnOCfn0Rz2Tnq0Bw==",
+  "soubor": "Hladina-pc-1.6.6.hl",
   "co": [
-   "Oblasti si můžeš seřadit podle sebe. V Nastavení je chyť za čárky vlevo a přesuň."
+   "Části Nastavení sbalíš a rozbalíš klepnutím na nadpis.",
+   "Tlačítko Uložit mají teď i narozeniny, kalendář, Notion a pořadí menu."
   ]
  }
 }
