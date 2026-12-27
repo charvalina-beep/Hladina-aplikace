@@ -1,0 +1,13 @@
+@import "pisma/pisma.css";
+*{box-sizing:border-box}
+body{margin:0;background:#1d1729;color:#f1ecfa;font:17px/1.65 Figtree,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 20px 64px}
+img{display:block;width:100%;max-width:520px;height:auto;margin:0 auto}
+h1,h2{font-family:Newsreader,Georgia,serif;font-weight:600;line-height:1.2;text-wrap:balance}
+h1{font-size:36px;margin:16px 0 12px}
+h2{font-size:24px;color:#cbb7f0;margin:36px 0 8px}
+p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:8px}
+a{color:#cbb7f0}
+.tl{display:inline-block;background:#cbb7f0;color:#1d1729;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:99px}
+footer{margin-top:44px;color:#b3a8c8;font-size:15px}
+a:focus-visible{outline:2px solid #f1ecfa;outline-offset:3px}
