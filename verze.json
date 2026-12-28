@@ -1,29 +1,28 @@
 {
- "kod": 14,
- "nazev": "1.7",
- "soubor": "Hladina-1.7.apk",
- "sha256": "85cdda9f6c9fb9bc6a316f18e9258b2d7c760c62f23efc8bf023f0c5ab6d18f4",
- "hladina": 45,
+ "kod": 15,
+ "nazev": "1.7.1",
+ "soubor": "Hladina-1.7.1.apk",
+ "sha256": "dcb912ed99cd2f3214e9890002f2848c075ed535be55d656cb4e0322c40df169",
+ "hladina": 46,
  "co": [
-  "Připomenutí ti teď v telefonu nosím osobně. Úkol nebo návyk v upozornění rovnou odškrtneš, nebo se ti ozvu za hodinu znovu.",
-  "Úkoly, návyky a nákupní seznamy ti umím připomenout. Vybereš si kdy a jestli se mám ozvat já, Google Kalendář, nebo oba.",
-  "Nákupnímu seznamu nastavíš, do kdy ho potřebuješ koupit.",
-  "Co se blíží, ukazuju na Dnešku v přehledných štítcích.",
-  "Levandulová barva je o kousek fialovější a logo se obléká do barvy, kterou máš zrovna vybranou.",
-  "Rozbalovací seznamy už vypadají jako zbytek Hladiny."
+  "Splněno v upozornění odškrtne u návyku jen jedno splnění, ne celý den.",
+  "U návyku si řekneš, co chceš počítat: nic, pokaždé stejné množství, nebo pokaždé jiné. A když ti něco chybí, přidáš si vlastní, třeba kliky.",
+  "Návyku nastavíš, kdy je den splněný, třeba 30 stran nebo 30 minut. Stačí splnit jedno a voda v kolečku ukazuje, jak jsi daleko.",
+  "Návyky na Dnešku mají míň textu a v nastavení návyku má každá část vlastní boxík.",
+  "V Chvilce pro sebe se můžeš podívat, jak ses měla ve stejný den před rokem, před dvěma a dál.",
+  "Připomenutí návyku umí počítat: když ho plníš třikrát denně, ozvu se jen kvůli tomu, co ještě zbývá."
  ],
  "pc": {
   "zaklad": 1,
-  "sha256": "90ff425a1c4ba15fa139dd1e49f15d8cc8eaac439ee4cbf2bf3f11767d9d83b4",
-  "podpis": "91DGWza8Yt6vsjsK7rovftpfJuRSDwmG77xnkwDP1EgILDHLNIeEwF2mT1qcqZNPWWPd2Rw3jc3mGV64hT5IBQ==",
-  "soubor": "Hladina-pc-1.7.hl",
+  "sha256": "192d5a78109c5f85997bdf2c27c8363eb445924ab4584822fe2e8f123c061bf8",
+  "podpis": "TrypmDKU3uA2/SCYp7oZDTyc0trf2tyk15FcfgdfT3LQcKSn+24CKA8eFFhtaHHimAW/oE5dsWBurUqFClhMDg==",
+  "soubor": "Hladina-pc-1.7.1.hl",
   "co": [
-   "V počítači připomínám, jen když máš Hladinu otevřenou. Ikonu mám teď samotné logo, aby byla vidět i zmenšená.",
-   "Úkoly, návyky a nákupní seznamy ti umím připomenout. Vybereš si kdy a jestli se mám ozvat já, Google Kalendář, nebo oba.",
-   "Nákupnímu seznamu nastavíš, do kdy ho potřebuješ koupit.",
-   "Co se blíží, ukazuju na Dnešku v přehledných štítcích.",
-   "Levandulová barva je o kousek fialovější a logo se obléká do barvy, kterou máš zrovna vybranou.",
-   "Rozbalovací seznamy už vypadají jako zbytek Hladiny."
+   "U návyku si řekneš, co chceš počítat: nic, pokaždé stejné množství, nebo pokaždé jiné. A když ti něco chybí, přidáš si vlastní, třeba kliky.",
+   "Návyku nastavíš, kdy je den splněný, třeba 30 stran nebo 30 minut. Stačí splnit jedno a voda v kolečku ukazuje, jak jsi daleko.",
+   "Návyky na Dnešku mají míň textu a v nastavení návyku má každá část vlastní boxík.",
+   "V Chvilce pro sebe se můžeš podívat, jak ses měla ve stejný den před rokem, před dvěma a dál.",
+   "Připomenutí návyku umí počítat: když ho plníš třikrát denně, ozvu se jen kvůli tomu, co ještě zbývá."
   ]
  }
 }
