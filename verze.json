@@ -1,23 +1,25 @@
 {
- "kod": 17,
- "nazev": "1.7.3",
- "soubor": "Hladina-1.7.3.apk",
- "sha256": "ec1704ac786c179e266cafddbc958632f2c804bab5cfd1160e03a8533491a12b",
- "hladina": 46,
+ "kod": 18,
+ "nazev": "1.7.4",
+ "soubor": "Hladina-1.7.4.apk",
+ "sha256": "ddf3f5e991e4b8281e7ccd3a5a0763840c74552a057dd3776227d2601eee30b4",
+ "hladina": 47,
  "co": [
-  "Většinu novinek si teď přinesu sama, bez instalace. Jen když se změní něco většího, třeba widgety, stáhneš si mě znovu v prohlížeči."
+  "Každý návyk ti teď připomenu po svém. K vodě řeknu něco jiného než ke čtení a občas přidám malou zajímavost."
  ],
  "tel": {
   "zaklad": 17,
-  "soubor": "Hladina-tel-1.7.3.hl",
-  "sha256": "a8658535237a4fb2b955fc388575ff441406c40b63b0db54590e27a4085576e1",
-  "podpis": "QlOBORRA0J25W3xVg6c1+50Dp0ttDqYpb+vRi8TO1eTfwjNucXCBqmL3ZDTwMLSp0y76nSSKdwBhxeIOBVpYGGJkup213oRDtZRoiQFKjSTVuk/AlGCmgp/KWzUr32xNhj1dXO4HSs9CeRiuhczfCNrF4mMtwi+bLX4OwFXe64iAu3hWuuqwSIu7J0vn2mWGep9FA9WUqg8cz+hZqzv/e6NuAPgA8KLtM18Le7gqt8XVi7hWontdIGaVY39ch8f5qgaoF4FpmWHi/RiyPSWS6MhuThE5DBV5r9oOsb3c5zCkJwrNHpQnDDu220pqQwM3jrvibHqTrPTskz+bub0o1c61v6T/Ti+9SJt4PSm6IIw77oB7LdlYOdDg3ddwcGE46P0BZaS2Q5Nbd1UFwH5RAr/oi1VTUZ7/3hVMqF/e37+PQKI8+TJeA7yXOt8dBA15JsTSlpjd/OjA3NBeR592u7l8VmeT9yIkl8U6P1NZsuZF9LRWR/GwtMIfLsfK8bz3"
+  "soubor": "Hladina-tel-1.7.4.hl",
+  "sha256": "5113a3eb1323e9473ad59604b382f1a1d5824b5cd8a6196902c1f8a55fe33519",
+  "podpis": "lEtgaOnWq6uxinR+OaQ5qpAmAbY2+KaGWBFjU2G96U28LaZHVkoSDxXHm88CjykfGXE2n6IViy82cnkzQ90Y7RCN6A4Fi1q0/+gczuXpheRvmnAWLSt3sleiO/n+uUT1PuNByNB3djJS++vYY4InEtUWT/JPoPzBk55qSDkVt3n4lelM/kWaND6iy8yCOJukOsM8oFtyQmNY2usGXQh2p0rnNPeGruAHrpNA+3KVMxMgL1RH1INC6z56k8d+qu7itAkEHlYLXlAfUqFenDqVL8DOPDoG7tUOZN+MJqpGHYmTVU1BulRo5QeykJI1DB3ap5U5tSLvQxQN98CBfND9/JyYJBCV//cqbcO5XiF/Mjdb7U/ENKZYT3qlugIJnEx6BwO5C7zju+7POM5jZ+Cffp8Gv2pSu6PXcTa4AxlWRoFN6zBYIBCAkdcIKwo/ihXyOrjYmDhyjFWu5zvXdmSaaOKw3gBHr8ZMbzhZAw+KMeAfSyWY27IU8s3SLTDvm4Wf"
  },
  "pc": {
   "zaklad": 1,
-  "sha256": "72d53bbd2baca0edcccb3e9bcb12d6004318195583929c3118dd7fb25e081d5f",
-  "podpis": "nVuK0ui4BiIYtgtcQiQ7nuryYE1oqf0PPudOUuD5i/nCXM4TpZ8/9Ym2SpkkovE1Y+5sH2VgVhTB0cU59wWqCg==",
-  "soubor": "Hladina-pc-1.7.3.hl",
-  "co": []
+  "sha256": "00ac9f50c2d8fe103d41adbf51d5e8369c55ee22d845b72503d4455e3c9c2013",
+  "podpis": "KOKyLBk11jemjjyDOoTlP8EqQBtkXv4d62Mzo9qZVMl0+BU+ukRMwsUTPCO9xYTMT/KDhRXtFL5OMWqubahSDQ==",
+  "soubor": "Hladina-pc-1.7.4.hl",
+  "co": [
+   "Každý návyk ti teď připomenu po svém. K vodě řeknu něco jiného než ke čtení a občas přidám malou zajímavost."
+  ]
  }
 }
