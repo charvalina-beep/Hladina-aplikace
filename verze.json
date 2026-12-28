@@ -1,28 +1,23 @@
 {
- "kod": 15,
- "nazev": "1.7.1",
- "soubor": "Hladina-1.7.1.apk",
- "sha256": "dcb912ed99cd2f3214e9890002f2848c075ed535be55d656cb4e0322c40df169",
+ "kod": 17,
+ "nazev": "1.7.3",
+ "soubor": "Hladina-1.7.3.apk",
+ "sha256": "ec1704ac786c179e266cafddbc958632f2c804bab5cfd1160e03a8533491a12b",
  "hladina": 46,
  "co": [
-  "Splněno v upozornění odškrtne u návyku jen jedno splnění, ne celý den.",
-  "U návyku si řekneš, co chceš počítat: nic, pokaždé stejné množství, nebo pokaždé jiné. A když ti něco chybí, přidáš si vlastní, třeba kliky.",
-  "Návyku nastavíš, kdy je den splněný, třeba 30 stran nebo 30 minut. Stačí splnit jedno a voda v kolečku ukazuje, jak jsi daleko.",
-  "Návyky na Dnešku mají míň textu a v nastavení návyku má každá část vlastní boxík.",
-  "V Chvilce pro sebe se můžeš podívat, jak ses měla ve stejný den před rokem, před dvěma a dál.",
-  "Připomenutí návyku umí počítat: když ho plníš třikrát denně, ozvu se jen kvůli tomu, co ještě zbývá."
+  "Většinu novinek si teď přinesu sama, bez instalace. Jen když se změní něco většího, třeba widgety, stáhneš si mě znovu v prohlížeči."
  ],
+ "tel": {
+  "zaklad": 17,
+  "soubor": "Hladina-tel-1.7.3.hl",
+  "sha256": "a8658535237a4fb2b955fc388575ff441406c40b63b0db54590e27a4085576e1",
+  "podpis": "QlOBORRA0J25W3xVg6c1+50Dp0ttDqYpb+vRi8TO1eTfwjNucXCBqmL3ZDTwMLSp0y76nSSKdwBhxeIOBVpYGGJkup213oRDtZRoiQFKjSTVuk/AlGCmgp/KWzUr32xNhj1dXO4HSs9CeRiuhczfCNrF4mMtwi+bLX4OwFXe64iAu3hWuuqwSIu7J0vn2mWGep9FA9WUqg8cz+hZqzv/e6NuAPgA8KLtM18Le7gqt8XVi7hWontdIGaVY39ch8f5qgaoF4FpmWHi/RiyPSWS6MhuThE5DBV5r9oOsb3c5zCkJwrNHpQnDDu220pqQwM3jrvibHqTrPTskz+bub0o1c61v6T/Ti+9SJt4PSm6IIw77oB7LdlYOdDg3ddwcGE46P0BZaS2Q5Nbd1UFwH5RAr/oi1VTUZ7/3hVMqF/e37+PQKI8+TJeA7yXOt8dBA15JsTSlpjd/OjA3NBeR592u7l8VmeT9yIkl8U6P1NZsuZF9LRWR/GwtMIfLsfK8bz3"
+ },
  "pc": {
   "zaklad": 1,
-  "sha256": "192d5a78109c5f85997bdf2c27c8363eb445924ab4584822fe2e8f123c061bf8",
-  "podpis": "TrypmDKU3uA2/SCYp7oZDTyc0trf2tyk15FcfgdfT3LQcKSn+24CKA8eFFhtaHHimAW/oE5dsWBurUqFClhMDg==",
-  "soubor": "Hladina-pc-1.7.1.hl",
-  "co": [
-   "U návyku si řekneš, co chceš počítat: nic, pokaždé stejné množství, nebo pokaždé jiné. A když ti něco chybí, přidáš si vlastní, třeba kliky.",
-   "Návyku nastavíš, kdy je den splněný, třeba 30 stran nebo 30 minut. Stačí splnit jedno a voda v kolečku ukazuje, jak jsi daleko.",
-   "Návyky na Dnešku mají míň textu a v nastavení návyku má každá část vlastní boxík.",
-   "V Chvilce pro sebe se můžeš podívat, jak ses měla ve stejný den před rokem, před dvěma a dál.",
-   "Připomenutí návyku umí počítat: když ho plníš třikrát denně, ozvu se jen kvůli tomu, co ještě zbývá."
-  ]
+  "sha256": "72d53bbd2baca0edcccb3e9bcb12d6004318195583929c3118dd7fb25e081d5f",
+  "podpis": "nVuK0ui4BiIYtgtcQiQ7nuryYE1oqf0PPudOUuD5i/nCXM4TpZ8/9Ym2SpkkovE1Y+5sH2VgVhTB0cU59wWqCg==",
+  "soubor": "Hladina-pc-1.7.3.hl",
+  "co": []
  }
 }

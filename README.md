@@ -4,7 +4,7 @@ Osobní plánovač v češtině pro Android 8 a novější a pro Windows 10 a 11
 
 ## Mobil
 
-**[Stáhnout Hladinu 1.7.1 pro Android](https://github.com/charvalina-beep/Hladina-aplikace/raw/main/Hladina-1.7.1.apk)**
+**[Stáhnout Hladinu 1.7.3 pro Android](https://github.com/charvalina-beep/Hladina-aplikace/raw/main/Hladina-1.7.3.apk)**
 
 Otevři stažený soubor v telefonu a povol instalaci z tohoto zdroje.
 
