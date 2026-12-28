@@ -1,25 +1,25 @@
 {
- "kod": 18,
- "nazev": "1.7.4",
- "soubor": "Hladina-1.7.4.apk",
- "sha256": "ddf3f5e991e4b8281e7ccd3a5a0763840c74552a057dd3776227d2601eee30b4",
- "hladina": 47,
+ "kod": 19,
+ "nazev": "1.7.5",
+ "soubor": "Hladina-1.7.5.apk",
+ "sha256": "af548da8fdae27b7698620210bcb48846cce86eb59cdb95eb43b87b3be90fff8",
+ "hladina": 48,
  "co": [
-  "Každý návyk ti teď připomenu po svém. K vodě řeknu něco jiného než ke čtení a občas přidám malou zajímavost."
+  "Když u cvičení vybereš druh, seznam se schová a hned se zeptám, kolik minut to bylo."
  ],
  "tel": {
   "zaklad": 17,
-  "soubor": "Hladina-tel-1.7.4.hl",
-  "sha256": "5113a3eb1323e9473ad59604b382f1a1d5824b5cd8a6196902c1f8a55fe33519",
-  "podpis": "lEtgaOnWq6uxinR+OaQ5qpAmAbY2+KaGWBFjU2G96U28LaZHVkoSDxXHm88CjykfGXE2n6IViy82cnkzQ90Y7RCN6A4Fi1q0/+gczuXpheRvmnAWLSt3sleiO/n+uUT1PuNByNB3djJS++vYY4InEtUWT/JPoPzBk55qSDkVt3n4lelM/kWaND6iy8yCOJukOsM8oFtyQmNY2usGXQh2p0rnNPeGruAHrpNA+3KVMxMgL1RH1INC6z56k8d+qu7itAkEHlYLXlAfUqFenDqVL8DOPDoG7tUOZN+MJqpGHYmTVU1BulRo5QeykJI1DB3ap5U5tSLvQxQN98CBfND9/JyYJBCV//cqbcO5XiF/Mjdb7U/ENKZYT3qlugIJnEx6BwO5C7zju+7POM5jZ+Cffp8Gv2pSu6PXcTa4AxlWRoFN6zBYIBCAkdcIKwo/ihXyOrjYmDhyjFWu5zvXdmSaaOKw3gBHr8ZMbzhZAw+KMeAfSyWY27IU8s3SLTDvm4Wf"
+  "soubor": "Hladina-tel-1.7.5.hl",
+  "sha256": "a4b85136a313c6132f4e2d17e6415893d3b37bac7312a072f23a582ce8e3d386",
+  "podpis": "n1nSFiFwFgOu0O+8Cr/W2Sa427r3RWcZxigRdDF1TJhhYtg7gd99csskBaMWX/4AO8l26Dt33C0jm5P6BDcZOtfaoNzVL6ILTZ22q/cjWHAvsyp2ono69VOoxMbKhsoHcw2pUM/8HvQIHK+WSR/XyRjjRTLlb0AflzuBNokfrHf6CEw628tknkejriy6YvJaUNaRQw5siYpW2oxZZ/J/oI1X10qqaPXr+bcp1Mkirhh46dBoUVvyOFIKzCbnnB1InwdP4P+Xai1G4ryTmwxsFRnkuCdAZc23bhLCkyaa9qCItFDj7h3Fiylz7jp9JKTqmFjySQjdTOWVS4HbM/bT7K62YgsMdO04s9nrf8ACXeA0KS7HEmpO7LOscVnUmsJGbI5QtaCAoC6MNvrCJo6piSiYTVtBqa5K9XkV/k1lSXuttWKXRzQXvu5wtjkPfnYlCrYszatGZ70MK83EzzOiI80xRM+QAOCp2YR6GyT/QqgPC4q+A5Y8QGHToywyjlLz"
  },
  "pc": {
   "zaklad": 1,
-  "sha256": "00ac9f50c2d8fe103d41adbf51d5e8369c55ee22d845b72503d4455e3c9c2013",
-  "podpis": "KOKyLBk11jemjjyDOoTlP8EqQBtkXv4d62Mzo9qZVMl0+BU+ukRMwsUTPCO9xYTMT/KDhRXtFL5OMWqubahSDQ==",
-  "soubor": "Hladina-pc-1.7.4.hl",
+  "sha256": "ddff04df9913948440f8bc0943016bc74c8223fcf2242153e312b3370aeed6e3",
+  "podpis": "tq/Z7JJyLy1mcBVoNdpsGJE8FFDhEO4S+PpEn4VJ5sdgVOP9MGaO/PX3P0uNoX9WUgPLmoFagR9TJnW8aIwjBw==",
+  "soubor": "Hladina-pc-1.7.5.hl",
   "co": [
-   "Každý návyk ti teď připomenu po svém. K vodě řeknu něco jiného než ke čtení a občas přidám malou zajímavost."
+   "Když u cvičení vybereš druh, seznam se schová a hned se zeptám, kolik minut to bylo."
   ]
  }
 }
