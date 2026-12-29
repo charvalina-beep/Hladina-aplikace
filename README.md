@@ -4,11 +4,11 @@ Osobní plánovač v češtině pro Android 8 a novější a pro Windows 10 a 11
 
 ## Mobil
 
-**[Stáhnout Hladinu 1.7.5 pro Android](https://github.com/charvalina-beep/Hladina-aplikace/raw/main/Hladina-1.7.5.apk)**
+**[Stáhnout Hladinu 1.8 pro Android](https://github.com/charvalina-beep/Hladina-aplikace/raw/main/Hladina-1.8.apk)**
 
 Otevři stažený soubor v telefonu a povol instalaci z tohoto zdroje.
 
-Na plochu si můžeš přidat widgety: podrž na ní prst, vyber Widgety a najdi Hladinu. Jsou čtyři: Dnešek, Návyky, Rychlý zápis a Bójka.
+Na plochu si můžeš přidat widgety: podrž na ní prst, vyber Widgety a najdi Hladinu. Je jich sedm: Dnešek, Návyky, Nákupy, Jídlo, Výzvy, Rychlý zápis a Bójka.
 
 ## Počítač
 

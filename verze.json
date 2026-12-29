@@ -1,25 +1,30 @@
 {
- "kod": 19,
- "nazev": "1.7.5",
- "soubor": "Hladina-1.7.5.apk",
- "sha256": "af548da8fdae27b7698620210bcb48846cce86eb59cdb95eb43b87b3be90fff8",
- "hladina": 48,
+ "kod": 20,
+ "nazev": "1.8",
+ "soubor": "Hladina-1.8.apk",
+ "sha256": "dc188b8032bcbbf4f7bbe2db764ed2f276c65449f7a4cb7be83fac7698ac5310",
+ "hladina": 49,
  "co": [
-  "Když u cvičení vybereš druh, seznam se schová a hned se zeptám, kolik minut to bylo."
+  "Na ploše telefonu mám nové widgety Nákupy, Jídlo a Výzvy a kolečka návyků jsou hezčí.",
+  "Umím připomenout i vaření, jídlo k dojedení, výzvy, kroky k cílům, deník a ohlédnutí. Všechno si zapneš v Připomenutí, na začátku je to vypnuté.",
+  "Pomodoro běží i v oznámení a jde z něj ovládat hudba ve Spotify.",
+  "V kalendáři v Úkolech umím ukázat i události z kalendáře v telefonu.",
+  "V Nastavení je přehled, kolik stálo povídání se mnou."
  ],
  "tel": {
-  "zaklad": 17,
-  "soubor": "Hladina-tel-1.7.5.hl",
-  "sha256": "a4b85136a313c6132f4e2d17e6415893d3b37bac7312a072f23a582ce8e3d386",
-  "podpis": "n1nSFiFwFgOu0O+8Cr/W2Sa427r3RWcZxigRdDF1TJhhYtg7gd99csskBaMWX/4AO8l26Dt33C0jm5P6BDcZOtfaoNzVL6ILTZ22q/cjWHAvsyp2ono69VOoxMbKhsoHcw2pUM/8HvQIHK+WSR/XyRjjRTLlb0AflzuBNokfrHf6CEw628tknkejriy6YvJaUNaRQw5siYpW2oxZZ/J/oI1X10qqaPXr+bcp1Mkirhh46dBoUVvyOFIKzCbnnB1InwdP4P+Xai1G4ryTmwxsFRnkuCdAZc23bhLCkyaa9qCItFDj7h3Fiylz7jp9JKTqmFjySQjdTOWVS4HbM/bT7K62YgsMdO04s9nrf8ACXeA0KS7HEmpO7LOscVnUmsJGbI5QtaCAoC6MNvrCJo6piSiYTVtBqa5K9XkV/k1lSXuttWKXRzQXvu5wtjkPfnYlCrYszatGZ70MK83EzzOiI80xRM+QAOCp2YR6GyT/QqgPC4q+A5Y8QGHToywyjlLz"
+  "zaklad": 20,
+  "soubor": "Hladina-tel-1.8.hl",
+  "sha256": "ea4c752133a57d842b618cd7753a1ba1df49abb05db3814faeed630b92124560",
+  "podpis": "MxEd2COO7uHM+XONOga1gvOHDhBCq12hJnOxFxdPOYb5Vg5E+v0DGNYxsx8J1UmsA3kQNaGIBxWEEKjvRDmt5QxH/SfNsZcakmQDzciXkZhdNLOvddPk4TyF9RAJwBZuRBhD+H87CXC9c5YheGVyCvLVilqGnCZg7cY5lWK95dMFj/yGKu67Uuvn+a1OS1ZLtNWWaQHvZoWf11NauZkZp4KgJ9iEzm04z4qzfQT+iWTKJW3RrM4bqmKYnh+uLyJ0bX4RpbZ2K3NRLA4BKC6c0steNW1WAtHRhE9iitu+aQyjlbYH8/ia78Ghe0faoYrFHJL4Y4EKvVNxgS274oc55pXVvbrKjAYETUd3JDO9yNU6nNhtiSXpWkL5wHJPEMZ36f4EkFKr7pXQVZeJ8EMHGeQd3rBSf7ApemNwL+AWCXo5bHtXrDUk/jzkk52u9j5jB7zqawEzE3fnsHA8B7ZyvwdWV36YIriylTsPxFsapSlfgrMyB7KOPJha6AjlZ8Mf"
  },
  "pc": {
   "zaklad": 1,
-  "sha256": "ddff04df9913948440f8bc0943016bc74c8223fcf2242153e312b3370aeed6e3",
-  "podpis": "tq/Z7JJyLy1mcBVoNdpsGJE8FFDhEO4S+PpEn4VJ5sdgVOP9MGaO/PX3P0uNoX9WUgPLmoFagR9TJnW8aIwjBw==",
-  "soubor": "Hladina-pc-1.7.5.hl",
+  "sha256": "b3ada495773da2a5f5ed4b777801bf5d2ecca1c10e19d91db62a45627c806310",
+  "podpis": "1mwdhMwBhW1BmpRhDOcA4nE9eQWko0gEd79SKAcxFaAHht0J0aM1e2YFjIy0t5+zh79zz/7SmzWX3tQR15koCQ==",
+  "soubor": "Hladina-pc-1.8.hl",
   "co": [
-   "Když u cvičení vybereš druh, seznam se schová a hned se zeptám, kolik minut to bylo."
+   "K Pomodoru jde ovládat hudba ve Spotify. Připojíš ho v Pomodoru, stačí jednou.",
+   "V Nastavení je přehled, kolik stálo povídání se mnou."
   ]
  }
 }
