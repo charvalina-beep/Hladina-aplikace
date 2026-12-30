@@ -1,30 +1,25 @@
 {
- "kod": 20,
- "nazev": "1.8",
- "soubor": "Hladina-1.8.apk",
- "sha256": "dc188b8032bcbbf4f7bbe2db764ed2f276c65449f7a4cb7be83fac7698ac5310",
- "hladina": 49,
+ "kod": 21,
+ "nazev": "1.8.1",
+ "soubor": "Hladina-1.8.1.apk",
+ "sha256": "11699da4e64e53de1b300e062b4a022832ca0c2f690df5757f3c63afeedddec0",
+ "hladina": 50,
  "co": [
-  "Na ploše telefonu mám nové widgety Nákupy, Jídlo a Výzvy a kolečka návyků jsou hezčí.",
-  "Umím připomenout i vaření, jídlo k dojedení, výzvy, kroky k cílům, deník a ohlédnutí. Všechno si zapneš v Připomenutí, na začátku je to vypnuté.",
-  "Pomodoro běží i v oznámení a jde z něj ovládat hudba ve Spotify.",
-  "V kalendáři v Úkolech umím ukázat i události z kalendáře v telefonu.",
-  "V Nastavení je přehled, kolik stálo povídání se mnou."
+  "Skupina Pro sebe se teď jmenuje Moje."
  ],
  "tel": {
   "zaklad": 20,
-  "soubor": "Hladina-tel-1.8.hl",
-  "sha256": "ea4c752133a57d842b618cd7753a1ba1df49abb05db3814faeed630b92124560",
-  "podpis": "MxEd2COO7uHM+XONOga1gvOHDhBCq12hJnOxFxdPOYb5Vg5E+v0DGNYxsx8J1UmsA3kQNaGIBxWEEKjvRDmt5QxH/SfNsZcakmQDzciXkZhdNLOvddPk4TyF9RAJwBZuRBhD+H87CXC9c5YheGVyCvLVilqGnCZg7cY5lWK95dMFj/yGKu67Uuvn+a1OS1ZLtNWWaQHvZoWf11NauZkZp4KgJ9iEzm04z4qzfQT+iWTKJW3RrM4bqmKYnh+uLyJ0bX4RpbZ2K3NRLA4BKC6c0steNW1WAtHRhE9iitu+aQyjlbYH8/ia78Ghe0faoYrFHJL4Y4EKvVNxgS274oc55pXVvbrKjAYETUd3JDO9yNU6nNhtiSXpWkL5wHJPEMZ36f4EkFKr7pXQVZeJ8EMHGeQd3rBSf7ApemNwL+AWCXo5bHtXrDUk/jzkk52u9j5jB7zqawEzE3fnsHA8B7ZyvwdWV36YIriylTsPxFsapSlfgrMyB7KOPJha6AjlZ8Mf"
+  "soubor": "Hladina-tel-1.8.1.hl",
+  "sha256": "5fe24b87a2f13f1d1c5c0b4f8be152a4c51cfe575cece45c68000768f7eebb67",
+  "podpis": "rHTsl0KVcjr4LldlqXbGH+NHe7WManMHe3zAb4i2PCygbA+hGiJ/fF1EGYHBSGaY+2u2DP4pX6LdWRkaUGW3+3Nmb6PDg81EmFJ1fiFOSxoKiRHKTEtI5IS+/XIuki9kKMeLtoodAQNTrUX2xkIY8m+ZA57RE8pl4gxvUuBJMlXvbkOQDPm6zwq9X5oYEiBTt47OThVDCUV0kFLPSW0971VFwYivxJPXRM54291LzcySbo/rSFhWBHMPhuUfcushSyc8L/h9osBcAqF1xC58/ccXt3mSe9hd0Y0Aa0jm9+cte29IUlNFcepp8g/RfcJ7dEO/R4uEqsHntEGM6ZqOI+pcPAW1EgfGMugqTouqpCTPvGPb/qRwA6vmvMAd8Aq3TW39Qk2jLzqyOqPhFUy5OxeqCHd/0kQSBnjwxDjxHddIhTm7zxY894Os9V5JbiKcYTFS+k9hi59plbCTc81F49nAn7HneN12Ct19bYKDJTldlg5ZvPuUZr/YMXPpd7js"
  },
  "pc": {
   "zaklad": 1,
-  "sha256": "b3ada495773da2a5f5ed4b777801bf5d2ecca1c10e19d91db62a45627c806310",
-  "podpis": "1mwdhMwBhW1BmpRhDOcA4nE9eQWko0gEd79SKAcxFaAHht0J0aM1e2YFjIy0t5+zh79zz/7SmzWX3tQR15koCQ==",
-  "soubor": "Hladina-pc-1.8.hl",
+  "sha256": "13a69b780bf1bead283379dd417268ebc4cfb4d84ce57f29520162767ffc4c29",
+  "podpis": "KO6tSau7XmX4XrHwXa7OQX5KqBYrfiR0+VRvICA4orHMLcQIHgZUGh6wfCyGV16Z8J6IjWghxv8Dgeb3TMHQCA==",
+  "soubor": "Hladina-pc-1.8.1.hl",
   "co": [
-   "K Pomodoru jde ovládat hudba ve Spotify. Připojíš ho v Pomodoru, stačí jednou.",
-   "V Nastavení je přehled, kolik stálo povídání se mnou."
+   "Skupina Pro sebe se teď jmenuje Moje."
   ]
  }
 }
