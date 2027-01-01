@@ -1,25 +1,35 @@
 {
- "kod": 21,
- "nazev": "1.8.1",
- "soubor": "Hladina-1.8.1.apk",
- "sha256": "11699da4e64e53de1b300e062b4a022832ca0c2f690df5757f3c63afeedddec0",
- "hladina": 50,
+ "kod": 22,
+ "nazev": "1.8.2",
+ "soubor": "Hladina-1.8.2.apk",
+ "sha256": "fff448a7a5774c57e45e52a3845fab421a15a3e4cf29344485318b53027be701",
+ "hladina": 51,
  "co": [
-  "Skupina Pro sebe se teď jmenuje Moje."
+  "Ve skupině Moje jsou Blízcí: každý má v domečku svůj pokoj. Zapíšeš si, co má kdo v oblibě, kdy má narozeniny a co jste spolu zažili, a já pohlídám, s kým jste dlouho nemluvili.",
+  "V Deníku svítí Světýlka. Za každou odpověď, co ti udělalo radost, se rozsvítí jedno nové a klepnutím si ho přečteš.",
+  "Cíl s knížkami má poličku. Každý hřbet je tak tlustý, kolik má knížka stránek.",
+  "Co v Deníku uložíš, zmizí z políčka a přesune se do zápisů. Kdykoli to můžeš upravit.",
+  "Spánek má vlastní kartu v Návycích: noc, týden i měsíc. A cíl návyku vidíš rovnou v jeho kartě.",
+  "Pomodoro je v menu ve skupině Plán, kuchyň se otevře přes celou obrazovku a odškrtnuté věci se hezky rozplynou."
  ],
  "tel": {
   "zaklad": 20,
-  "soubor": "Hladina-tel-1.8.1.hl",
-  "sha256": "5fe24b87a2f13f1d1c5c0b4f8be152a4c51cfe575cece45c68000768f7eebb67",
-  "podpis": "rHTsl0KVcjr4LldlqXbGH+NHe7WManMHe3zAb4i2PCygbA+hGiJ/fF1EGYHBSGaY+2u2DP4pX6LdWRkaUGW3+3Nmb6PDg81EmFJ1fiFOSxoKiRHKTEtI5IS+/XIuki9kKMeLtoodAQNTrUX2xkIY8m+ZA57RE8pl4gxvUuBJMlXvbkOQDPm6zwq9X5oYEiBTt47OThVDCUV0kFLPSW0971VFwYivxJPXRM54291LzcySbo/rSFhWBHMPhuUfcushSyc8L/h9osBcAqF1xC58/ccXt3mSe9hd0Y0Aa0jm9+cte29IUlNFcepp8g/RfcJ7dEO/R4uEqsHntEGM6ZqOI+pcPAW1EgfGMugqTouqpCTPvGPb/qRwA6vmvMAd8Aq3TW39Qk2jLzqyOqPhFUy5OxeqCHd/0kQSBnjwxDjxHddIhTm7zxY894Os9V5JbiKcYTFS+k9hi59plbCTc81F49nAn7HneN12Ct19bYKDJTldlg5ZvPuUZr/YMXPpd7js"
+  "soubor": "Hladina-tel-1.8.2.hl",
+  "sha256": "61502eb637f83aeb0138b84c641a27e6fc53bf389440972b7bf02aa8954a7e32",
+  "podpis": "R/QDbKjvXBDSvFE1ns/CHaS/CMJUTRFSqYc0rHB1ENfuzRe8GOYyuefMzoPf9P1eJQAJaSgEBNT2oQjklDadbN60QiDGpV11GwHdWiUroXgX95dzdpwOZFIBKJhkhNyB5GgSMQgTcuPrTEmrlTdQzWIWg53vCUdRiSuLOSdjJS4Sy5pyIHHe/YfnfwR1EBTXChENjP+zcJc/u4Sn8oopKsIXaFzn/chgg/D1BE7W7oPYi6XScyEHeJddG5/oWKXFevBuQSDLPg+ZEtcBAFQ5xWkZLkPnvkNTgV4E3OaEIe9cjVkMReLYQLX4GF5NaEHQbcSWxeMHruVnF1mYyz3/3TNFOPvjmWbCYvQ8wD070UBFn/S6Nr+Gn8vpsUsIlyHV0ap2Nk2ZMApbK3L7D3B9s9Wa4uno3A2IEhOuIysKSI2OlLoiwz+nr4dVVDVIG1AEwkPb41SkwSssfEa982F7uvTwFJNxvCH05ahj99TVE93K0LgZ7dr/4Id2XPT2+66v"
  },
  "pc": {
   "zaklad": 1,
-  "sha256": "13a69b780bf1bead283379dd417268ebc4cfb4d84ce57f29520162767ffc4c29",
-  "podpis": "KO6tSau7XmX4XrHwXa7OQX5KqBYrfiR0+VRvICA4orHMLcQIHgZUGh6wfCyGV16Z8J6IjWghxv8Dgeb3TMHQCA==",
-  "soubor": "Hladina-pc-1.8.1.hl",
+  "sha256": "afc62f13ea8f01f5671a7a5de97c5ae92694cc1411fdcfef6b9db8b5f24ebce9",
+  "podpis": "7R0FVKwlTGxrHt+mxtS+3GbPIP/VY5Bs2yE/cgnHGaUKGXmsj8xmkrci0YXbje6fwzOfxubLylzwGyhO9eg0Aw==",
+  "soubor": "Hladina-pc-1.8.2.hl",
   "co": [
-   "Skupina Pro sebe se teď jmenuje Moje."
+   "Ve skupině Moje jsou Blízcí: každý má v domečku svůj pokoj. Zapíšeš si, co má kdo v oblibě, kdy má narozeniny a co jste spolu zažili, a já pohlídám, s kým jste dlouho nemluvili.",
+   "V Deníku svítí Světýlka. Za každou odpověď, co ti udělalo radost, se rozsvítí jedno nové a klepnutím si ho přečteš.",
+   "Cíl s knížkami má poličku. Každý hřbet je tak tlustý, kolik má knížka stránek.",
+   "Co v Deníku uložíš, zmizí z políčka a přesune se do zápisů. Kdykoli to můžeš upravit.",
+   "Spánek má vlastní kartu v Návycích: noc, týden i měsíc. A cíl návyku vidíš rovnou v jeho kartě.",
+   "Pomodoro je v menu ve skupině Plán, kuchyň se otevře přes celou obrazovku a odškrtnuté věci se hezky rozplynou."
   ]
  }
 }
