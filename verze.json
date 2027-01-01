@@ -1,35 +1,27 @@
 {
- "kod": 22,
- "nazev": "1.8.2",
- "soubor": "Hladina-1.8.2.apk",
- "sha256": "fff448a7a5774c57e45e52a3845fab421a15a3e4cf29344485318b53027be701",
- "hladina": 51,
+ "kod": 23,
+ "nazev": "1.8.3",
+ "soubor": "Hladina-1.8.3.apk",
+ "sha256": "49af5d7f1a6ede104bf1239b8980502524b8afbea2226be5ecac60d5c902ac16",
+ "hladina": 52,
  "co": [
-  "Ve skupině Moje jsou Blízcí: každý má v domečku svůj pokoj. Zapíšeš si, co má kdo v oblibě, kdy má narozeniny a co jste spolu zažili, a já pohlídám, s kým jste dlouho nemluvili.",
-  "V Deníku svítí Světýlka. Za každou odpověď, co ti udělalo radost, se rozsvítí jedno nové a klepnutím si ho přečteš.",
-  "Cíl s knížkami má poličku. Každý hřbet je tak tlustý, kolik má knížka stránek.",
-  "Co v Deníku uložíš, zmizí z políčka a přesune se do zápisů. Kdykoli to můžeš upravit.",
-  "Spánek má vlastní kartu v Návycích: noc, týden i měsíc. A cíl návyku vidíš rovnou v jeho kartě.",
-  "Pomodoro je v menu ve skupině Plán, kuchyň se otevře přes celou obrazovku a odškrtnuté věci se hezky rozplynou."
+  "Výzvy se přestěhovaly do Návyků. U návyku zapneš Sbírat medaile, nebo si ho dáš jen na zkoušku a po 30 dnech se zeptám, co dál. Tvoje výzvy, dny i medaile zůstaly.",
+  "Z Knihovny se dostaneš rovnou na cíl i na návyk čtení."
  ],
  "tel": {
   "zaklad": 20,
-  "soubor": "Hladina-tel-1.8.2.hl",
-  "sha256": "61502eb637f83aeb0138b84c641a27e6fc53bf389440972b7bf02aa8954a7e32",
-  "podpis": "R/QDbKjvXBDSvFE1ns/CHaS/CMJUTRFSqYc0rHB1ENfuzRe8GOYyuefMzoPf9P1eJQAJaSgEBNT2oQjklDadbN60QiDGpV11GwHdWiUroXgX95dzdpwOZFIBKJhkhNyB5GgSMQgTcuPrTEmrlTdQzWIWg53vCUdRiSuLOSdjJS4Sy5pyIHHe/YfnfwR1EBTXChENjP+zcJc/u4Sn8oopKsIXaFzn/chgg/D1BE7W7oPYi6XScyEHeJddG5/oWKXFevBuQSDLPg+ZEtcBAFQ5xWkZLkPnvkNTgV4E3OaEIe9cjVkMReLYQLX4GF5NaEHQbcSWxeMHruVnF1mYyz3/3TNFOPvjmWbCYvQ8wD070UBFn/S6Nr+Gn8vpsUsIlyHV0ap2Nk2ZMApbK3L7D3B9s9Wa4uno3A2IEhOuIysKSI2OlLoiwz+nr4dVVDVIG1AEwkPb41SkwSssfEa982F7uvTwFJNxvCH05ahj99TVE93K0LgZ7dr/4Id2XPT2+66v"
+  "soubor": "Hladina-tel-1.8.3.hl",
+  "sha256": "607fe5499a34d93ce59ba5070f884fd2d41e583c837667cf8696f09da21cba5b",
+  "podpis": "Nu+VSv6S02Q49OOTF5V3V0kuwKaEuqCfJczNsHzCUozerup5VQWpcyJdKsokxfI5d+A2O8sKQCmdmxJuEpgk/OUjIv0K3HZK5xCKrSmmqyz5sr0d2Gc3fIN17LLs20FijFuqGDmI5h2y7VBltaT2YuHiwYWpMiUTfnmbm5hWalw8Lf+JK4XipB/piZWIEQbc9913qTfNAUqK6QMGjXl6pwgYQh/3zBCwsG3w7fmOrGtCVLy5ohkrgcMSVQb0kKMsLvTtGOBPhiQYly1ujv+vtXWRCSQBp0LL7yHNC7dCFIOi703NbHQa/F0INHliGAkHxlsp9N6Abxz7D22cOIJkba98QU8IzvB6sRjCNGihU2UgZD8ZI4tp9MN74ukeyg2kJVx2AWc1TbYz+/c4YdOgpTKSIB/f0lsnMeKA9lAMJffFSTNHRUQmhVvVuzkRhF03RMm8DmFWEwgIIO66l/vMDgdc738ICwedq+Kn6GkTV/eIMkuZ2MJw4RPpvH5kJcGA"
  },
  "pc": {
   "zaklad": 1,
-  "sha256": "afc62f13ea8f01f5671a7a5de97c5ae92694cc1411fdcfef6b9db8b5f24ebce9",
-  "podpis": "7R0FVKwlTGxrHt+mxtS+3GbPIP/VY5Bs2yE/cgnHGaUKGXmsj8xmkrci0YXbje6fwzOfxubLylzwGyhO9eg0Aw==",
-  "soubor": "Hladina-pc-1.8.2.hl",
+  "sha256": "20b3035919aea37316a63569705f9b9c163c84cfe83d89089efdfa8630fb7f79",
+  "podpis": "gG2U5D5CZ81uAS05wIpJ6+LpNloJQpaQ0dcl+37Gh327fCf7BxmdsNF4ENkUVLRkw8/MY2h7wFbqco+mPAvuBw==",
+  "soubor": "Hladina-pc-1.8.3.hl",
   "co": [
-   "Ve skupině Moje jsou Blízcí: každý má v domečku svůj pokoj. Zapíšeš si, co má kdo v oblibě, kdy má narozeniny a co jste spolu zažili, a já pohlídám, s kým jste dlouho nemluvili.",
-   "V Deníku svítí Světýlka. Za každou odpověď, co ti udělalo radost, se rozsvítí jedno nové a klepnutím si ho přečteš.",
-   "Cíl s knížkami má poličku. Každý hřbet je tak tlustý, kolik má knížka stránek.",
-   "Co v Deníku uložíš, zmizí z políčka a přesune se do zápisů. Kdykoli to můžeš upravit.",
-   "Spánek má vlastní kartu v Návycích: noc, týden i měsíc. A cíl návyku vidíš rovnou v jeho kartě.",
-   "Pomodoro je v menu ve skupině Plán, kuchyň se otevře přes celou obrazovku a odškrtnuté věci se hezky rozplynou."
+   "Výzvy se přestěhovaly do Návyků. U návyku zapneš Sbírat medaile, nebo si ho dáš jen na zkoušku a po 30 dnech se zeptám, co dál. Tvoje výzvy, dny i medaile zůstaly.",
+   "Z Knihovny se dostaneš rovnou na cíl i na návyk čtení."
   ]
  }
 }
